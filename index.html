@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ficha de Ordem Paranormal</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <nav class="toolbar no-print">
+      <strong>◉ ARQUIVO // ORDEM PARANORMAL</strong>
+      <div>
+        <button id="printBtn">IMPRIMIR</button
+        ><button id="saveBtn" class="dark">SALVAR FICHA</button>
+      </div>
+    </nav>
+    <main class="sheet">
+      <span class="vertical-label">FICHA DE AGENTE</span>
+      <header class="header">
+        <div class="top-fields">
+          <label><b>PERSONAGEM</b><input data-save value="Félix Lobos" /></label
+          ><label><b>JOGADOR</b><input data-save value="Noah" /></label>
+        </div>
+        <div class="logo">
+          <span class="sigil">◉</span>
+          <div><strong>ORDEM</strong><em>PARANORMAL</em><small>RPG</small></div>
+        </div>
+      </header>
+      <div class="columns">
+        <section class="left">
+          <div class="attributes">
+            <div class="core">ATRIBUTOS</div>
+            <div class="hex h1">
+              <strong>2</strong><b>AGILIDADE</b><small>AGI</small>
+            </div>
+            <div class="hex h2">
+              <strong>3</strong><b>INTELECTO</b><small>INT</small>
+            </div>
+            <div class="hex h3">
+              <strong>2</strong><b>VIGOR</b><small>VIG</small>
+            </div>
+            <div class="hex h4">
+              <strong>1</strong><b>PRESENÇA</b><small>PRE</small>
+            </div>
+            <div class="hex h5">
+              <strong>1</strong><b>FORÇA</b><small>FOR</small>
+            </div>
+          </div>
+          <div class="fields-grid">
+            <label class="full"
+              ><b>ORIGEM</b><input data-save value="Universitário" /></label
+            ><label class="full"
+              ><b>CLASSE</b><input data-save value="Especialista" /></label
+            ><label><b>NEX</b><input data-save value="5" /><i>%</i></label
+            ><label><b>PE / RODADA</b><input data-save value="1" /></label
+            ><label><b>DESL</b><input data-save value="9m" /></label>
+          </div>
+          <div class="status">
+            <div>
+              <label><input data-save value="18" /><strong>PV</strong></label
+              ><b>PONTOS DE VIDA</b><small>Atuais</small>
+            </div>
+            <div>
+              <label><input data-save value="14" /><strong>PE</strong></label
+              ><b>PONTOS DE ESFORÇO</b><small>Atuais</small>
+            </div>
+          </div>
+          <div class="defenses">
+            <div>
+              <input data-save value="12" />
+              <section>
+                <h3>DEFESA</h3>
+                <small>= 10 + AGI + Equip. + Outros</small>
+              </section>
+            </div>
+            <div>
+              <input data-save value="16" />
+              <section>
+                <h3>SAN</h3>
+                <small>SANIDADE</small>
+              </section>
+            </div>
+          </div>
+          <label class="line"><b>PROTEÇÃO</b><input data-save /></label
+          ><label class="line"><b>RESISTÊNCIAS</b><input data-save /></label>
+        </section>
+        <section class="skills">
+          <h2>PERÍCIAS</h2>
+          <div class="skill-head">
+            <span>Perícia</span><span>Dados</span><span>Bônus</span
+            ><span>Treino</span><span>Outros</span>
+          </div>
+          <div id="skillList"></div>
+          <small class="note"
+            >* Penalidade de carga &nbsp; • &nbsp; ** Somente treinado.</small
+          >
+        </section>
+      </div>
+      <section class="attacks">
+        <h2>ATAQUES</h2>
+        <div class="attack-head">
+          <span>Nome</span><span>Teste</span><span>Dano</span
+          ><span>Crítico / Alcance / Especial</span>
+        </div>
+        <div id="attackList"></div>
+      </section>
+      <section class="notes">
+        <h2>ANOTAÇÕES DE CAMPO</h2>
+        <textarea
+          data-save
+          placeholder="Registre pistas, condições, equipamentos ou o que a entidade deixou..."
+        ></textarea>
+      </section>
+      <footer>
+        DOCUMENTO DE AGENTE // ORDEM PARANORMAL RPG // USO PESSOAL
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>
